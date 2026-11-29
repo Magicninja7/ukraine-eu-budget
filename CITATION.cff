@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "What would Ukraine get from the EU budget? Policy brief, technical appendix and replication files"
+authors:
+  - family-names: Ptaszek
+    given-names: Jan
+date-released: 2026-11-29
+version: "v9"
+doi: 10.5281/zenodo.24657039
+license: CC-BY-4.0
+type: software
+keywords:
+  - EU budget
+  - MFF 2028-2034
+  - enlargement
+  - Ukraine
+  - NRPP
+  - Montenegro
