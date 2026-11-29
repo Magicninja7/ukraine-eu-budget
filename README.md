@@ -61,4 +61,4 @@ November 2026. World Bank WDI codes are in Appendix 2.
 
 ## Checks
 
-`output/checks.csv` lists every check (327 at release); all pass. Where the text was corrected after v8, the `where_published` column gives the old value in brackets.
+`output/checks.csv` lists every check (327 at release); all pass. 
