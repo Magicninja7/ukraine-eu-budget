@@ -1,0 +1,286 @@
+\documentclass[11pt]{article}
+\usepackage[a4paper,left=2cm,right=2cm,top=1.8cm,bottom=2cm]{geometry}
+% Compile with XeLaTeX.
+\usepackage{iftex}
+\ifPDFTeX
+  \usepackage[T1]{fontenc}
+  \usepackage{mathpazo}
+  \usepackage{tgpagella}
+  \usepackage[scaled=0.92]{helvet}
+  \usepackage[gen]{eurosym}
+\else
+  \usepackage{mathpazo}
+  \usepackage[no-math]{fontspec}
+  \setmainfont{TeX Gyre Pagella}
+  \setsansfont{TeX Gyre Heros}[Scale=0.92]
+  \newcommand{\euro}{€}
+\fi
+\usepackage{etoolbox}
+\usepackage{xcolor}
+\usepackage{titlesec}
+\usepackage{booktabs,tabularx,array}
+\usepackage{enumitem}
+\usepackage{amsmath}
+\usepackage{pgfplots}
+\pgfplotsset{compat=1.18}
+\usetikzlibrary{calc,positioning,shapes.geometric}
+\usepackage{xurl}
+\usepackage[colorlinks, linkcolor=ecblue, urlcolor=ecblue, filecolor=ecblue]{hyperref}
+\hypersetup{pdftitle={What would Ukraine get from the EU budget?}, pdfauthor={Jan Ptaszek}, pdfsubject={Policy brief: EU budget and enlargement}, pdfkeywords={EU budget, MFF 2028-2034, enlargement, Ukraine, NRPP, Montenegro}}
+\newcommand{\doi}{10.5281/zenodo.24657039}
+\newcommand{\doilink}{\href{https://doi.org/\doi}{doi:\doi}}
+\usepackage{microtype}
+\usepackage{needspace}
+
+\definecolor{ecred}{HTML}{E3120B}
+\definecolor{ecblue}{HTML}{006BA2}
+\definecolor{ecgrey}{HTML}{758D99}
+\definecolor{eclight}{HTML}{B7C6CF}
+\definecolor{ecpink}{HTML}{FCE8E7}
+\definecolor{ecbar}{HTML}{DB444B}
+\definecolor{ecteal}{HTML}{3EBCD2}
+\definecolor{navy}{HTML}{1F3A5F}
+\definecolor{boxbg}{HTML}{EEF3F6}
+
+\newcommand{\eur}{\euro}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{5pt}
+\setlist{itemsep=2pt,topsep=3pt,leftmargin=1.2em}
+
+\titleformat{\section}{\sffamily\Large\bfseries\color{navy}}{\thesection}{0.7em}{}
+\titlespacing*{\section}{0pt}{12pt}{4pt}
+\newcommand{\charthead}[2]{\par\noindent{\color{ecgrey}\rule{\linewidth}{0.4pt}}\par\vspace{2pt}{\sffamily\bfseries #1\par}\vspace{1pt}{\sffamily\small\color{black!75} #2\par}\vspace{4pt}}
+\newcounter{fignum}
+\newcommand{\fighead}[2]{\refstepcounter{fignum}\charthead{Figure~\thefignum.\enspace #1}{#2}}
+\newcommand{\chartsource}[1]{\par\vspace{2pt}{\sffamily\color{ecgrey}\footnotesize #1}\par\vspace{4pt}}
+\newcommand{\stat}[3]{\begin{minipage}[t]{0.31\linewidth}\sffamily{\color{#1}\fontsize{21}{25}\selectfont\bfseries #2}\par\vspace{2pt}{\footnotesize\raggedright #3\par}\end{minipage}}
+\newcommand{\lead}[1]{\textbf{#1}\ }
+% ---- Links into the appendix -------------------------------------------
+% \applinkmode: none = plain text (safe default for distribution)
+%               file = relative link to \appfile (only for a .zip bundle; breaks if renamed)
+%               url  = hosted appendix: \appurl#page=N (works in browsers and on mobile)
+\providecommand{\applinkmode}{none}
+\newcommand{\appfile}{Ptaszek_2026_Ukraine_EU_budget_technical_appendix.pdf}
+\newcommand{\appurl}{https://doi.org/10.5281/zenodo.24657039}% url mode needs a direct link to the appendix PDF for #page= to work
+% First page of each appendix in the appendix PDF (update if its pagination changes)
+\csdef{apppage@1}{1}\csdef{apppage@2}{3}\csdef{apppage@3}{5}\csdef{apppage@4}{8}\csdef{apppage@5}{10}\csdef{apppage@6}{11}\csdef{apppage@7}{12}\csdef{apppage@8}{13}\csdef{apppage@9}{15}\csdef{apppage@10}{16}\csdef{apppage@11}{17}\csdef{apppage@12}{18}\csdef{apppage@13}{20}\csdef{apppage@14}{21}
+\newcommand{\appdest}[2]{%
+  \ifdefstring{\applinkmode}{url}{\href{\appurl\#page=\csname apppage@#1\endcsname}{#2}}{%
+  \ifdefstring{\applinkmode}{file}{\href{\appfile\#section.#1}{#2}}{#2}}}
+\newcommand{\app}[1]{\appdest{#1}{Appendix~#1}}
+\newcommand{\apps}[3]{\appdest{#1}{Appendices~#1}#2\appdest{#3}{#3}}
+\newcommand{\takeaway}[1]{\par\noindent\colorbox{boxbg}{\parbox{\dimexpr\linewidth-2\fboxsep}{\sffamily\small #1}}\par}
+\AtBeginEnvironment{tikzpicture}{\sffamily}
+\AtBeginEnvironment{tabularx}{\sffamily}
+
+\pgfplotsset{/pgf/number format/1000 sep={}, /pgf/number format/assume math mode=true,
+  every axis/.append style={font=\small\sffamily, axis line style={draw=none}, tick style={draw=none}, tick label style={font=\small\sffamily}},
+  ecbars/.style={xbar, bar width=7pt, xmajorgrids, grid style={eclight!60}, y dir=reverse}}
+
+\begin{document}
+\pagestyle{plain}
+
+%==================== PAGE 1 ====================
+{\sffamily\color{ecgrey}\footnotesize\bfseries Policy brief \enspace|\enspace EU budget and enlargement}\par
+\vspace{2pt}{\color{navy}\rule{\linewidth}{0.8pt}}\par\vspace{8pt}
+{\raggedright\sffamily\color{navy}\fontsize{22}{26}\selectfont\bfseries What would Ukraine get from the EU budget?\par}
+\vspace{5pt}
+{\raggedright\large Under the Commission's rules for Montenegro, Ukraine would receive \eur63--175bn in EU grants over 2028--34. The amount depends on one political decision: which past EU loans count as aid given before it joined.\par}
+\vspace{6pt}
+% TODO: add affiliation and ORCID after the name if wanted, e.g. Jan Ptaszek\,(\href{https://orcid.org/0000-0000-0000-0000}{ORCID})
+{\sffamily\small\bfseries Jan Ptaszek}\enspace{\sffamily\color{ecgrey}\footnotesize 29 November 2026\enspace|\enspace Short version\enspace|\enspace\doilink\par\vspace{1pt}Equations, data and caveats: technical appendix in the same record, referred to as ``Appendix~N''}\par
+\vspace{12pt}
+
+\noindent\stat{navy}{\eur63--175bn}{Grants to Ukraine over 2028--34 if it joined in 2028. The low end counts only past grants; the high end counts all civilian loans too.}\hfill
+\stat{ecblue}{\eur113bn}{The reference case, which counts grants plus the reform loans paid through the Ukraine Facility (Section~3)}\hfill
+\stat{ecgrey}{\eur39--105bn}{Extra cost to the current 27 members over 2028--34 in the reference case. The budget it adds to needs every member's approval.}
+\vspace{8pt}
+
+{\sffamily\large\bfseries\color{navy} In short}\par\vspace{2pt}
+\begin{itemize}[itemsep=2pt]
+\item \textbf{The cap, not the formula, sets Ukraine's allocation.} Under the Montenegro rules, a new member receives what the EU's allocation formula gives it, up to a ceiling of 105\% of the aid it received before joining. Farm support is added separately. For Ukraine the formula always overshoots that ceiling, so its allocation reflects how much the EU gave it in the past rather than how poor it is.
+\item \textbf{The open question is what counts.} Most EU money sent to Ukraine since 2022 has been loans. Counting only grants gives \eur63bn; counting all civilian loans gives almost three times as much (Figure~1). This report counts loans tied to reforms and leaves out loans that cover the state's running costs in wartime.
+\item \textbf{Member states keep their money, but must agree to add more.} The Montenegro method adds to the budget instead of cutting other countries' shares. That requires all 27 governments to agree. How much new money they must add depends on how much of the \eur100bn the EU has planned for Ukraine in 2028–34 will be grants.
+\item \textbf{Without the cap, the formula gives an extreme result.} It squares the gap between EU and national income, and on its own it would give Ukraine half of the funds it distributes (\eur379bn). That result shows why the cap matters. 
+\item \textbf{Mostly 2021 data, but the result depends little on them.} The capped core uses only past EU commitments; pre-war data enter through farm area and Ukraine's own payments (Section~2).
+\end{itemize}
+
+\par\noindent\begin{minipage}{\linewidth}
+\fighead{Ukraine's envelope depends on what counts as aid before joining}{Ukraine's National and Regional Partnership Plan, 2028--34, accession in 2028, Montenegro rules, \eur bn}
+\begin{tikzpicture}
+\begin{axis}[ecbars, bar width=12pt, scale only axis, width=0.52\linewidth, height=3.0cm, xmin=0, xmax=260, xtick={0,50,...,250},
+  axis x line*=top, ytick={0,...,3}, enlarge y limits=0.18,
+  yticklabels={Grants only, + loans via the Ukraine Facility (reference case), + all other civilian loans, + defence loan},
+  nodes near coords, nodes near coords style={font=\small\bfseries, anchor=west, fill=white, inner sep=1.5pt}, clip=false]
+\addplot[fill=eclight, draw=none, bar shift=0pt] coordinates {(63,0)};
+\addplot[fill=ecblue, draw=none, bar shift=0pt] coordinates {(113,1)};
+\addplot[fill=ecblue!45, draw=none, bar shift=0pt] coordinates {(175,2)};
+\addplot[fill=eclight, draw=none, bar shift=0pt] coordinates {(238,3)};
+\draw[dashed, thick] (axis cs:112.6,-0.6) -- (axis cs:112.6,3.6) node[below, font=\footnotesize, align=center]{Poland's general\\allocation};
+\end{axis}
+\end{tikzpicture}
+\chartsource{Each bar adds one category to the one above it. Bars include about \eur6.5bn of home-affairs and cross-border money, which Poland's general allocation (\eur112.6bn) does not. For comparison, the formula without the cap would give Ukraine \eur379bn (Section~1). Source: COM(2025) 565; COM(2026) 334; author's calculations (\app{9}, \app{11}, \app{13})}
+\end{minipage}\par
+
+%==================== HOW THE MONEY IS SHARED ====================
+\needspace{14\baselineskip}\section{Why the formula needs a cap}
+\lead{Left to itself, the formula would give Ukraine half of the funds.} From 2028 the Commission wants one national envelope per country, the \emph{National and Regional Partnership Plan}, merging cohesion and farm funding; about \eur749bn of it is shared by a formula. Ukraine's score under that formula exceeds that of all 27 member states together, so it would get 51\%: \eur379bn over seven years, or \eur767bn if the pot were enlarged so that member states kept their \eur749bn. Taken from an unchanged pot, it would push 23 of 27 member states below their guaranteed minimums for farmers and poorer regions. Combining every data choice that lowers Ukraine's share still leaves about 40\% (\apps{4}{--}{7}).
+
+\begin{center}
+\begin{tikzpicture}[box/.style={draw=none, fill=boxbg, rounded corners=3pt, minimum height=2.5cm, text width=3.5cm, align=center, inner sep=6pt},
+  op/.style={font=\sffamily\bfseries\huge, color=navy}]
+\node[box] (a) {{\bfseries How many?}\\[3pt]\small share of the EU's people and of its rural poor\\[5pt]{\color{ecbar}\bfseries Ukraine: 10.5\%}};
+\node[op, right=0.25cm of a] (x1) {$\times$};
+\node[box, right=0.25cm of x1] (b) {{\bfseries How poor?}\\[3pt]\small EU income $\div$ the country's income, \textbf{squared}\\[5pt]{\color{ecbar}\bfseries Ukraine: $2.56^2\approx6.6$}};
+\node[op, right=0.25cm of b] (x2) {$\times$};
+\node[box, right=0.25cm of x2] (c) {{\bfseries Poor regions}\\[3pt]\small bonus for people in regions below 75\% of EU income\\[5pt]{\color{ecbar}\bfseries Ukraine: $\times1.9$}};
+\node[box, below=0.7cm of b, text width=12.4cm, minimum height=1.3cm, fill=ecpink] (d) {{\bfseries Score.} Each country's share of the \eur749bn pot is its score divided by the sum of all scores.\\[2pt]\small{\color{ecbar}\bfseries Ukraine's score (1.32) is higher than that of all 27 member states together (1.29)}\\[2pt]\footnotesize\color{ecgrey} Equations: Appendix 1. Ukraine's inputs: Appendix 2. Calculation: Appendix 4};
+\draw[->, thick, navy] (b.south) -- (d.north);
+\end{tikzpicture}
+\end{center}
+\vspace{-2pt}
+{\small \textbf{Why:} income enters \emph{squared}, so a country with half the income of another counts four times as much per person counted. Measured against the average of an EU that includes Ukraine, the poorest member state (Bulgaria) has about 63\% of average income, and inside the EU this works as intended. Ukraine has about 39\%, so each person counted there weighs about three times as much as one in Bulgaria and twenty times as much as one in Germany.}
+
+\lead{The safety net does not fit Ukraine.} For current members, the proposed framework adds a floor and a ceiling: no country's share may fall below 80\% or rise above 105\% of its share in the current 2021--27 budget. Rebuilding the calculation from public data reproduces the Commission's figures closely, to within 0.07 percentage points on average (\app{3}). The mechanism cannot work for Ukraine, which has no share in the current budget to measure against.
+
+\takeaway{\textbf{The Commission's answer, for Montenegro (June 2026):} keep the formula, but put a corridor around the \emph{euros} the candidate received in EU pre-accession aid in 2021--27: at most 105\%, at least 80\%. Farm payments are calculated separately and phased in over ten years. The next sections apply these rules to Ukraine. Details: \app{8}.}
+
+%==================== THE CAP ====================
+\needspace{14\baselineskip}\section{The cap, not the formula, decides}
+The formula would give Ukraine far more than the cap allows, so the cap sets the amount. The same is true in every version tested: whatever counts as aid, and whichever years are used, Ukraine's allocation reaches the ceiling. Its allocation therefore depends on \textbf{how much the EU gave it before joining}, not on how poor it is.
+
+That has an unusual consequence: \textbf{every euro that counts as pre-accession aid, loan or grant, becomes \eur1.05 of grants, paid out evenly over the first seven years of membership.} If those years span two EU budgets, only part falls in 2028--34 (for accession in 2032, three-sevenths). Decisions on what the EU commits to Ukraine now, and on how those commitments are classified, are also decisions on Ukraine's place in the EU budget later.
+
+\par\noindent\begin{minipage}{\linewidth}
+\fighead{Ukraine's core allocation: formula against cap}{Over 2028--34, \eur bn; non-farm part of the envelope, which the cap applies to}
+\begin{tikzpicture}
+\begin{axis}[ecbars, bar width=16pt, scale only axis, width=0.62\linewidth, height=3.6cm, xmin=0, xmax=260, xtick={0,50,...,250},
+  axis x line*=top, ytick={0,1,2,3}, enlarge y limits=0.25,
+  yticklabels={What the formula gives, Cap{,} all civilian loans, Floor{,} all civilian loans, Cap{,} reference case},
+  nodes near coords, nodes near coords style={font=\small\bfseries, anchor=west}, clip=false]
+\addplot[fill=ecbar, draw=none, bar shift=0pt] coordinates {(230,0)};
+\addplot[fill=ecblue!45, draw=none, bar shift=0pt] coordinates {(132,1)};
+\addplot[fill=eclight, draw=none, bar shift=0pt] coordinates {(101,2)};
+\addplot[fill=ecblue, draw=none, bar shift=0pt] coordinates {(71,3)};
+\end{axis}
+\end{tikzpicture}
+\chartsource{EU aid to Ukraine in 2021--27, defence excluded: \eur126bn with all civilian loans; \eur68bn with grants and the loans paid through the Ukraine Facility only. Cap $=1.05\times$ aid, floor $=0.80\times$ aid. Calculation and other baselines: \app{10}}
+\end{minipage}\par
+
+\takeaway{\textbf{Check on Montenegro.} With Montenegro's own data, the formula gives between two and a half and five and a half times the \eur1.1bn the Commission proposed (up to nine times on the whole pot). The proposed figure can only be the cap, and it matches the Commission's statement that Montenegro's pre-accession aid was ``above EUR 1 billion, including loans''. Montenegro's farm support matches the EU-27 average per hectare of eligible farmland, the rate used for Ukraine here (\app{8}).}
+
+\takeaway{\textbf{Does pre-war data distort the result?} Less than one might expect. The capped core uses no economic data at all, only what the EU committed. Pre-war (2021) data enter in three places. \emph{Farm area}: the 23m ha sown in 2025 on government-controlled land, instead of 32m ha of pre-war cropland, would cut the envelope by about \eur10bn. \emph{Other EU spending}: the higher ceilings for EU-wide programmes are scaled by population and GDP; deducting refugees abroad would trim the \eur36.5bn line by about \eur4.5bn. That lowers the cost to the EU-27 but does not change what Ukraine receives. \emph{Ukraine's own payments}: nominal GDP in 2024 (about \eur176bn) was already above 2021's \eur169bn in euros, so they change little. Population, refugees and regional output matter only for the uncapped formula, where wartime data would raise Ukraine's share further (\app{14}).}
+
+%==================== WHAT COUNTS ====================
+\needspace{14\baselineskip}\section{What counts as ``aid before joining''?}
+Since 2022, about five in six euros the EU has committed to Ukraine have been loans. Montenegro's baseline explicitly includes loans, so loans can count. The question is which. This report applies one test, \textbf{purpose}: pre-accession aid pays for the reforms and investment that prepare a country for membership.
+\begin{itemize}
+\item \textbf{The Ukraine Facility's loans count.} Like Montenegro's Reform and Growth Facility, they are paid out against a reform plan. That includes the \eur15bn of the Ukraine Support Loan paid out through the Facility in 2026--27, on the same reform conditions as the Facility's own \eur33bn. Ukraine must repay them (the Support Loan part only if Russia pays reparations), as Montenegro must repay its loans. Repayment terms are not the test. The comparison is economic rather than legal: none of Ukraine's 2021--27 aid came from the EU's pre-accession instrument (IPA~III), but neither did Montenegro's counted loans.
+\item \textbf{Other civilian loans do not count.} Macro-financial assistance, the EU's share of the G7 ERA loan and the macro-financial half of the Ukraine Support Loan's civilian part cover the state's running costs in wartime. Financially they are close to grants (the ERA loan is serviced from immobilised Russian assets; the Support Loan is repayable only if Russia pays reparations), so a test based on terms would count them, while a test based on purpose does not.
+\item \textbf{Defence loans do not count either.} They finance weapons rather than reforms for membership.
+\end{itemize}
+The \textbf{reference case} (\eur113bn envelope; \eur67.8bn of aid counted) applies this test strictly. Counting all civilian loans (\eur175bn) is the reading closest to the wording of the Montenegro package, and adding the defence loan (\eur238bn) the widest. The rest of this report uses the reference case as its baseline. It is a benchmark for comparison and should not be read as a forecast.
+
+\par\noindent\begin{minipage}{\linewidth}
+\fighead{EU money committed to Ukraine, by year}{Non-defence commitments, \eur bn. From 2028: the up to \eur100bn planned for Ukraine in 2028--34, spread evenly}
+\begin{tikzpicture}
+\begin{axis}[ybar stacked, bar width=12pt, scale only axis, width=0.88\linewidth, height=4.6cm, ymin=0, ymax=38, ytick={0,10,20,30}, xtick={2021,...,2034}, x tick label style={font=\footnotesize}, ymajorgrids, grid style={eclight!60}, axis y line*=right, enlarge x limits=0.05,
+ legend style={draw=none, fill=white, font=\small, at={(0.5,-0.14)}, anchor=north, legend columns=2, /tikz/every even column/.append style={column sep=8pt}}, legend cell align=left]
+\addplot[fill=ecblue, draw=none] coordinates {(2021,0.17)(2022,1.44)(2023,0.40)(2024,4.55)(2025,4.47)(2026,4.39)(2027,4.40)(2028,4.86)(2029,4.86)(2030,4.86)(2031,4.86)(2032,4.86)(2033,4.86)(2034,4.86)};
+\addplot[fill=eclight, draw=none] coordinates {(2021,0)(2022,7.2)(2023,18.0)(2024,8.25)(2025,26.35)(2026,24.95)(2027,21.55)(2028,9.43)(2029,9.43)(2030,9.43)(2031,9.43)(2032,9.43)(2033,9.43)(2034,9.43)};
+\legend{Grants, Loans (from 2028: loans and guarantee provisioning)}
+\draw[ecgrey, dashed] (axis cs:2027.5,0) -- (axis cs:2027.5,35);
+\node[font=\footnotesize, color=ecgrey, anchor=north east] at (axis cs:2027.4,35) {current budget, 2021--27};
+\node[font=\footnotesize, color=ecgrey, anchor=north west] at (axis cs:2027.6,35) {next budget: up to \eur100bn};
+\end{axis}
+\end{tikzpicture}
+\chartsource{NDICI grants (2021--22), EU macro-financial assistance, Ukraine Facility, ERA loan, Ukraine Support Loan (civilian part), humanitarian aid. From 2028: 34\% grant share assumed (Section~5). Data and definitions: \app{9}}
+\end{minipage}\par
+
+\takeaway{\textbf{This is the largest choice in the whole calculation.} It moves Ukraine's envelope by more than all other assumptions together, and nothing in the Montenegro package settles it. It will have to be settled in Ukraine's accession treaty.}
+
+%==================== YEAR BY YEAR ====================
+\needspace{14\baselineskip}\section{Year by year}
+\par\noindent\begin{minipage}{\linewidth}
+\fighead{Ukraine's envelope by year, accession in 2028}{\eur bn a year. Bars: reference case. Diamonds: total with all civilian loans counted (core \eur18.9bn instead of \eur10.2bn)}
+\begin{tikzpicture}
+\begin{axis}[ybar stacked, bar width=22pt, scale only axis, width=0.62\linewidth, height=4.4cm, ymin=0, ymax=30, ytick={0,10,20,30}, xtick={2028,...,2034}, ymajorgrids, grid style={eclight!60}, axis y line*=right, enlarge x limits=0.09,
+ legend style={draw=none, fill=white, font=\small, at={(1.10,0.5)}, anchor=west}, legend cell align=left, clip=false]
+\addplot[fill=ecblue, draw=none] coordinates {(2028,10.17)(2029,10.17)(2030,10.17)(2031,10.17)(2032,10.17)(2033,10.17)(2034,10.17)};
+\addplot[fill=ecteal, draw=none] coordinates {(2028,3.67)(2029,4.04)(2030,4.40)(2031,4.77)(2032,5.50)(2033,6.24)(2034,6.97)};
+\addplot[fill=eclight, draw=none] coordinates {(2028,0.86)(2029,0.95)(2030,0.95)(2031,0.95)(2032,0.95)(2033,0.95)(2034,0.95)};
+\addlegendimage{legend image code/.code={\node[diamond, fill=ecbar, inner sep=1.9pt] at (0.45em,0.4em) {};}}
+\legend{Core (capped), Farm support (phased in), Home affairs{,} cross-border, All civilian loans{,} total}
+\foreach \x/\y in {2028/23.44, 2029/23.90, 2030/24.27, 2031/24.63, 2032/25.37, 2033/26.10, 2034/26.84}{
+  \edef\tmp{\noexpand\node[diamond, fill=ecbar, inner sep=1.9pt] at (axis cs:\x,\y) {};}\tmp}
+\node[font=\small\bfseries, anchor=south] at (axis cs:2028,14.9) {14.7};
+\node[font=\small\bfseries, anchor=south] at (axis cs:2034,18.3) {18.1};
+\end{axis}
+\end{tikzpicture}
+\chartsource{Farm support rises from 40\% to 76\% of the EU-27 level per hectare, as for Montenegro; it reaches 100\% only in 2037. Data: \app{11}}
+\end{minipage}\par
+
+In the reference case the envelope runs from \eur14.7bn in 2028 to \eur18.1bn in 2034; with all civilian loans counted, from \eur23.4bn to \eur26.8bn. In both, the core is the same every year and all the growth comes from farm support, which starts at 40\% of what EU farmers receive and rises each year.
+
+Farm support is sized at the EU-27 rate per hectare of eligible farmland and applied here to Ukraine's 32m ha of cropland. The EU figure includes permanent grassland, so a like-for-like Ukrainian area would be larger: counting meadows and pasture (about 41m ha) adds about \eur10bn over 2028--34. In the other direction, the 23m ha sown in 2025 on government-controlled land would cut about \eur10bn. The Commission has already signalled limiting Ukraine's farm terms, which may result in tighter rules than Montenegro's; freezing them at the first-year level would cut about \eur10bn (\app{13}).
+
+\par\noindent\begin{minipage}{\linewidth}
+\fighead{If Ukraine joins later: depends on which years count}{Reference case, \eur bn a year, by year of membership. Solid: aid measured over 2021--27, as in the Montenegro package, for any accession date. Dashed: variant in which the seven-year window moves with the accession date}
+\begin{tikzpicture}
+\begin{axis}[scale only axis, width=0.62\linewidth, height=4.4cm, xmin=0.6, xmax=7.4, ymin=0, ymax=27, xtick={1,...,7}, xlabel={Year of membership}, xlabel style={font=\footnotesize\sffamily}, ytick={0,5,...,25}, ymajorgrids, grid style={eclight!60}, axis y line*=right, clip=false,
+ legend style={draw=none, fill=white, font=\footnotesize, at={(1.10,0.5)}, anchor=west}, legend cell align=left]
+\addplot[navy, very thick, mark=*, mark size=1.6pt] coordinates {(1,14.70)(2,15.16)(3,15.52)(4,15.89)(5,16.62)(6,17.36)(7,18.09)};
+\addplot[ecblue, very thick, dashed, mark=square*, mark size=1.5pt] coordinates {(1,18.74)(2,19.20)(3,19.57)(4,19.93)(5,20.67)(6,21.40)(7,22.14)};
+\addplot[ecteal, very thick, dashed, mark=triangle*, mark size=2pt] coordinates {(1,21.05)(2,21.51)(3,21.87)(4,22.24)(5,22.97)(6,23.71)(7,24.44)};
+\addplot[ecbar, very thick, dashed, mark=diamond*, mark size=2pt] coordinates {(1,19.52)(2,19.98)(3,20.35)(4,20.72)(5,21.45)(6,22.18)(7,22.92)};
+\legend{Any date{,} 2021--27 window, Joins 2030{,} window 2023--29, Joins 2032{,} window 2025--31, Joins 2035{,} window 2028--34}
+\draw[ecgrey, dotted, thick] (axis cs:0.6,14.29) -- (axis cs:7.4,14.29);
+\node[font=\footnotesize, color=ecgrey, anchor=north west, fill=white, inner sep=1pt] at (axis cs:0.65,9.6) {Dotted: before joining, up to \eur14.3bn a year};
+\end{axis}
+\end{tikzpicture}
+\chartsource{Dotted line: annual average of the \eur100bn planned for 2028--34, mostly loans and guarantees. In the moving windows the 2028--34 support is counted in full, as successor to the Ukraine Facility. Years of membership after 2034 assume the same rules continue. Data: \app{11}, Table~11.3}
+\end{minipage}\par
+
+The Montenegro package measures aid over ``the 2021--2027 envelope'', the budget period before its assumed accession. For a later Ukrainian accession that wording supports more than one reading. \textbf{If the window stays at 2021--27, the accession date does not change the annual amount} (solid line). If it moves with the date, the date matters, and the direction depends on what is counted. In the reference case a later window drops the small early years of 2021--27 and takes in more of the \eur100bn planned for 2028--34, so joining later raises the core from \eur10.2bn to \eur14--17bn a year; it peaks for entry in 2032 and falls back for 2035, when the large Facility loans of 2025--27 drop out of the window. With all civilian loans counted, the effect is reversed: the large wartime loans of 2022--27 drop out of the window, and entry in 2035 rather than 2030 or 2032 cuts the core from about \eur22bn to \eur15bn a year. If the window is the budget period before accession, only a 2035 entry moves (to 2028--34). None of these readings is settled.
+
+%==================== COST ====================
+\section{What it costs the current member states}
+Following the Montenegro method, the EU would \textbf{add} money for Ukraine rather than take it from current member states. Two things reduce the extra cost: Ukraine's own payments into the budget, and whatever share of the \eur100bn planned for Ukraine in 2028–34 can be moved into its allocation after accession. \textbf{That share is the main unknown.} The proposal sends grants, and the money set aside to back a budget guarantee, through a Ukraine Reserve. It caps grants at \eur13.5bn a year (2025 prices), and puts no yearly limit on loans, which are outside the budget ceilings. It sets no split between them; that is decided in each annual budget (European Court of Auditors, Opinion 07/2026). This report assumes a 34\% grant share, as in the Ukraine Facility.
+
+\par\noindent\begin{minipage}{\linewidth}
+\fighead{Extra cost to the EU-27, accession in 2028}{\eur bn a year over 2028--34, after Ukraine's own contributions, by what counts as aid and by how much of the \eur100bn for Ukraine offsets the cost}
+\begin{tikzpicture}
+\begin{axis}[xbar, bar width=11pt, scale only axis, width=0.55\linewidth, height=3.4cm, xmin=0, xmax=30, xtick={0,5,...,30}, axis x line*=top, xmajorgrids, grid style={eclight!60}, y dir=reverse,
+  ytick={0,1}, yticklabels={Reference case (\eur113bn), All civilian loans (\eur175bn)}, enlarge y limits=0.5,
+  nodes near coords, nodes near coords style={font=\footnotesize, anchor=west}, /pgf/number format/.cd, fixed, fixed zerofill, precision=1,
+  legend style={draw=none, fill=white, font=\footnotesize, at={(0.5,-0.06)}, anchor=north, legend columns=1}, legend image code/.code={\fill[#1] (0cm,-0.08cm) rectangle (0.3cm,0.08cm);}, legend cell align=left, clip=false]
+\addplot[fill=ecblue, draw=none] coordinates {(5.5,0) (14.3,1)};
+\addplot[fill=ecbar, draw=none] coordinates {(15.0,0) (23.7,1)};
+\legend{All \eur100bn offsets the cost (upper bound on the offset), Only the assumed grant part offsets (34\%)}
+\end{axis}
+\end{tikzpicture}
+\chartsource{Includes Ukraine's envelope, its share of EU-wide programmes and administration, minus the offset and Ukraine's own payments (about \eur1.7bn a year). Later accession dates: \app{12}}
+\end{minipage}\par
+
+The low end of each range assumes the whole \eur100bn becomes grants in Ukraine's envelope. That is \textbf{an upper bound on the offset}: loans and guarantee capacity cost the budget little up front, so converting them into grants is new spending. The assumption would hold only if the \eur100bn had been paid out almost entirely as grants. The high end counts only the assumed grant share. This is probably closer to how finance ministries in net-contributor countries will see it: the \eur100bn is a ceiling drawn on only as needed, so unused headroom is money not yet raised from national treasuries. In the reference case the extra cost is \eur39--105bn over 2028--34, about \eur6--15bn a year, or 0.02--0.07\% of EU income; with all civilian loans counted, \eur100--166bn, about \eur14--24bn a year, or 0.06--0.11\% of EU income. In each case the range reflects this single question, not uncertainty about Ukraine.
+
+For Ukraine, the \eur100bn means about \eur14bn a year, two-thirds of it loans and guarantees. As a member it would get \eur15--18bn a year in the reference case and \eur23--27bn with all civilian loans counted, all of it grants. In the reference case the amount rises by 3--27\% and grants roughly triple; with all civilian loans counted, the amount rises by 60--90\% and grants about fivefold.
+
+\lead{Adding money is politically difficult.} ``Member states keep what they have'' describes how the Montenegro method works; it does not predict the political result. Every step needs unanimity: the MFF regulation (all governments, plus the European Parliament's consent), the decision on how the EU raises its revenue (all governments, then ratification in every member state), and Ukraine's accession treaty (ratification by all 27). The Commission's 2028--34 proposal already stands at 1.26\% of EU income; Ukraine would add about 0.02--0.07 points in the reference case and 0.06--0.11 with all civilian loans counted. That is small against the total, but large enough for any net contributor to make it a condition. Because the Montenegro method promises no cuts for current members, the full cost shows up as new money they must agree to pay.
+
+%==================== CONCLUSION ====================
+\needspace{14\baselineskip}\section{What to watch in Ukraine's accession talks}
+\begin{enumerate}[itemsep=5pt, leftmargin=1.5em]
+\item \textbf{What counts as pre-accession aid.} Which loans count moves Ukraine's envelope from \eur63bn to \eur175bn (\eur238bn with the defence loan); \eur113bn in the reference case. Each euro that counts becomes \eur1.05 of grants over the first seven years of membership.
+\item \textbf{The grant share of the \eur100bn planned for Ukraine.} It decides whether Ukraine costs the EU-27 about \eur6bn or \eur15bn a year (reference case) or \eur14bn or \eur24bn (all civilian loans), for accession in 2028. The low figures are upper bounds on the offset.
+\item \textbf{Farm terms and farm area.} The Commission has signalled tighter limits for Ukraine. They matter for Ukraine's farmers and for trade; for the total, the terms move it by about \eur10bn and the choice of area (wartime, pre-war or including pasture) by about \eur10bn either way.
+\item \textbf{The unanimity points.} The extra money needs a unanimous MFF, a unanimously agreed and nationally ratified own-resources decision, and an accession treaty ratified by all 27. Each is a veto point for a net contributor.
+\item \textbf{Which years count.} If aid is measured over 2021--27, as in the Montenegro package, the accession date does not change the annual amount. If the window moves with the date, it does, by up to about \eur6bn a year, in a direction that depends on what is counted.
+\item \textbf{The formula itself} matters little while the Montenegro cap applies: Ukraine's poverty does not set its allocation. It would matter only if the cap were dropped, and then it would give Ukraine half the pot.
+\end{enumerate}
+
+\vspace{6pt}
+{\footnotesize\sffamily\color{ecgrey}\textbf{Main sources.} European Commission, proposal for National and Regional Partnership Plans, COM(2025) 565, Annex I; financial package for Montenegro, COM(2026) 334; \textit{Preparing for a wider Union}, COM(2026) 705; Member States allocation (July 2025); European Court of Auditors, Opinion 07/2026 on Global Europe; Eurostat; World Bank; Ukrstat; A.~Matthews, capreform.eu. All amounts in current prices, except where marked as 2025 prices; Ukraine's data are for 2021 and government-controlled territory. Full sources, data, equations and caveats: technical appendix, \doilink; what is not covered: \app{14}.\par
+\vspace{3pt}\textbf{Cite as:} Ptaszek, J. (2026). \textit{What would Ukraine get from the EU budget?} Policy brief. Zenodo. \doilink. \textbf{Licence:} \href{https://creativecommons.org/licenses/by/4.0/}{CC BY 4.0}.\par}
+
+\end{document}
