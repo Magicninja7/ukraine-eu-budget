@@ -1,0 +1,139 @@
+section,quantity,value,unit
+B formula (App. 4),Ukraine GDP per head PPP (USD),19774,USD
+B formula (App. 4),Ukraine GDP ratio to EU-27,0.380504,ratio
+B formula (App. 4),Ukraine GNI ratio to EU-27,0.3717,ratio
+B formula (App. 4),w_UA,0.105192,share
+B formula (App. 4),GNI_EU28 (EU-27 = 1),0.951302,ratio
+B formula (App. 4),RPG_UA,0.384938,
+B formula (App. 4),bracket^2 UA,12.5636,
+B formula (App. 4),A_UA,1.32158,
+B formula (App. 4),sum A_j EU-27 (EU-28 averages),1.28921,
+B formula (App. 4),alpha_UA (S0),0.5062,share
+B formula (App. 4),"Ukraine general allocation, pot unchanged",378.973,EUR bn
+B formula (App. 4),"Ukraine general allocation, EU-27 kept whole",767.462,EUR bn
+B sensitivity (App. 6),"alpha_UA, EU-27 averages (no recalculation)",0.505419,share
+B sensitivity (App. 6),"alpha_UA, GNI per head 20,336",0.482095,share
+B sensitivity (App. 6),"alpha_UA, GNI per head 19,200",0.510827,share
+B sensitivity (App. 6),"alpha_UA, Rural AROPE 18.4%",0.435705,share
+B sensitivity (App. 6),"alpha_UA, Rural AROPE 47.5%",0.580602,share
+B sensitivity (App. 6),"alpha_UA, PPS vs PPP -3%",0.524615,share
+B sensitivity (App. 6),"alpha_UA, PPS vs PPP +3%",0.488203,share
+B sensitivity (App. 6),"alpha_UA, Combined low (AROPE low, GNI 20,336, +3%)",0.394828,share
+B farm term (App. 5),APG_UA S4 90% of EU-27,0,
+B farm term (App. 5),alpha_UA S4 90% of EU-27,0.511004,share
+B farm term (App. 5),APG_UA S3 EUR205/ha,0.119463,
+B farm term (App. 5),alpha_UA S3 EUR205/ha,0.55802,share
+B farm term (App. 5),APG_UA S2 EUR130/ha,0.672171,
+B farm term (App. 5),alpha_UA S2 EUR130/ha,0.709396,share
+B farm term (App. 5),APG_UA S1 25% of EU-27,2.1157,
+B farm term (App. 5),alpha_UA S1 25% of EU-27,0.877954,share
+C corridor (App. 3),corridor model share BE,0.90903,%
+C corridor (App. 3),corridor model share BG,2.625,%
+C corridor (App. 3),corridor model share CZ,3.73181,%
+C corridor (App. 3),corridor model share DK,0.937737,%
+C corridor (App. 3),corridor model share DE,8.11429,%
+C corridor (App. 3),corridor model share EE,0.708087,%
+C corridor (App. 3),corridor model share IE,1.55014,%
+C corridor (App. 3),corridor model share EL,5.586,%
+C corridor (App. 3),corridor model share ES,10.3342,%
+C corridor (App. 3),corridor model share FR,10.7888,%
+C corridor (App. 3),corridor model share HR,1.85394,%
+C corridor (App. 3),corridor model share IT,10.2673,%
+C corridor (App. 3),corridor model share CY,0.191375,%
+C corridor (App. 3),corridor model share LV,1.134,%
+C corridor (App. 3),corridor model share LT,1.722,%
+C corridor (App. 3),corridor model share LU,0.0478437,%
+C corridor (App. 3),corridor model share HU,4.68868,%
+C corridor (App. 3),corridor model share MT,0.133962,%
+C corridor (App. 3),corridor model share NL,0.968835,%
+C corridor (App. 3),corridor model share AT,1.26307,%
+C corridor (App. 3),corridor model share PL,15.3405,%
+C corridor (App. 3),corridor model share PT,4.4375,%
+C corridor (App. 3),corridor model share RO,7.4025,%
+C corridor (App. 3),corridor model share SI,0.641106,%
+C corridor (App. 3),corridor model share SK,2.4885,%
+C corridor (App. 3),corridor model share FI,1.06213,%
+C corridor (App. 3),corridor model share SE,1.0717,%
+C corridor (App. 3),corridor mean abs error,0.0740023,pp
+C limits (App. 7),alpha_UA with EU-27-only corridor,0.374734,share
+A package (App. 8-13),baseline 2021-27 grants,19.825,EUR bn
+A package (App. 8-13),baseline 2021-27 reference,67.825,EUR bn
+A package (App. 8-13),baseline 2021-27 civilian,126.125,EUR bn
+A package (App. 8-13),baseline 2021-27 defence,186.125,EUR bn
+A package (App. 8-13),"K, formula result on non-CAP element",230.302,EUR bn
+A package (App. 8-13),"envelope 2028-34, grants",62.941,EUR bn
+A package (App. 8-13),"envelope 2028-34, reference",113.341,EUR bn
+A package (App. 8-13),"envelope 2028-34, civilian",174.556,EUR bn
+A package (App. 8-13),"envelope 2028-34, defence",237.556,EUR bn
+A package (App. 8-13),annual envelope ref 2028,14.6975,EUR bn
+A package (App. 8-13),annual envelope civ 2028,23.4425,EUR bn
+A package (App. 8-13),annual envelope ref 2029,15.1567,EUR bn
+A package (App. 8-13),annual envelope civ 2029,23.9017,EUR bn
+A package (App. 8-13),annual envelope ref 2030,15.5235,EUR bn
+A package (App. 8-13),annual envelope civ 2030,24.2685,EUR bn
+A package (App. 8-13),annual envelope ref 2031,15.8903,EUR bn
+A package (App. 8-13),annual envelope civ 2031,24.6353,EUR bn
+A package (App. 8-13),annual envelope ref 2032,16.624,EUR bn
+A package (App. 8-13),annual envelope civ 2032,25.369,EUR bn
+A package (App. 8-13),annual envelope ref 2033,17.3577,EUR bn
+A package (App. 8-13),annual envelope civ 2033,26.1027,EUR bn
+A package (App. 8-13),annual envelope ref 2034,18.0914,EUR bn
+A package (App. 8-13),annual envelope civ 2034,26.8364,EUR bn
+A package (App. 8-13),baseline rolling 2030 grants,27.9293,EUR bn
+A package (App. 8-13),baseline rolling 2030 reference,94.7864,EUR bn
+A package (App. 8-13),baseline rolling 2030 civilian,145.886,EUR bn
+A package (App. 8-13),baseline rolling 2032 grants,32.6936,EUR bn
+A package (App. 8-13),baseline rolling 2032 reference,110.158,EUR bn
+A package (App. 8-13),baseline rolling 2032 civilian,143.258,EUR bn
+A package (App. 8-13),baseline rolling 2035 grants,34,EUR bn
+A package (App. 8-13),baseline rolling 2035 reference,100,EUR bn
+A package (App. 8-13),baseline rolling 2035 civilian,100,EUR bn
+A cost (App. 12),gross reference 2028 fixed,150.298,EUR bn
+A cost (App. 12),net A reference 2028 fixed,38.7044,EUR bn
+A cost (App. 12),net B reference 2028 fixed,104.704,EUR bn
+A cost (App. 12),net A % EU GNI (22.5 tn) reference,0.0245804,%
+A cost (App. 12),net B % EU GNI (22.5 tn) reference,0.0664958,%
+A cost (App. 12),gross reference 2030 fixed,104.29,EUR bn
+A cost (App. 12),net A reference 2030 fixed,24.5802,EUR bn
+A cost (App. 12),net B reference 2030 fixed,71.723,EUR bn
+A cost (App. 12),gross reference 2030 rolling,124.511,EUR bn
+A cost (App. 12),net A reference 2030 rolling,44.8012,EUR bn
+A cost (App. 12),net B reference 2030 rolling,91.9441,EUR bn
+A cost (App. 12),gross reference 2032 fixed,61.2163,EUR bn
+A cost (App. 12),net A reference 2032 fixed,13.3906,EUR bn
+A cost (App. 12),net B reference 2032 fixed,41.6763,EUR bn
+A cost (App. 12),gross reference 2032 rolling,80.2661,EUR bn
+A cost (App. 12),net A reference 2032 rolling,32.4403,EUR bn
+A cost (App. 12),net B reference 2032 rolling,60.7261,EUR bn
+A cost (App. 12),gross civilian 2028 fixed,211.513,EUR bn
+A cost (App. 12),net A civilian 2028 fixed,99.9194,EUR bn
+A cost (App. 12),net B civilian 2028 fixed,165.919,EUR bn
+A cost (App. 12),net A % EU GNI (22.5 tn) civilian,0.0634569,%
+A cost (App. 12),net B % EU GNI (22.5 tn) civilian,0.105372,%
+A cost (App. 12),gross civilian 2030 fixed,148.015,EUR bn
+A cost (App. 12),net A civilian 2030 fixed,68.3052,EUR bn
+A cost (App. 12),net B civilian 2030 fixed,115.448,EUR bn
+A cost (App. 12),gross civilian 2030 rolling,162.836,EUR bn
+A cost (App. 12),net A civilian 2030 rolling,83.1262,EUR bn
+A cost (App. 12),net B civilian 2030 rolling,130.269,EUR bn
+A cost (App. 12),gross civilian 2032 fixed,87.4513,EUR bn
+A cost (App. 12),net A civilian 2032 fixed,39.6256,EUR bn
+A cost (App. 12),net B civilian 2032 fixed,67.9113,EUR bn
+A cost (App. 12),gross civilian 2032 rolling,95.1611,EUR bn
+A cost (App. 12),net A civilian 2032 rolling,47.3353,EUR bn
+A cost (App. 12),net B civilian 2032 rolling,75.6211,EUR bn
+A cost (App. 12),gross reference 2035 fixed,150.298,EUR bn
+A cost (App. 12),net A reference 2035 fixed,138.704,EUR bn
+A cost (App. 12),net B reference 2035 fixed,138.704,EUR bn
+A cost (App. 12),gross reference 2035 rolling,184.082,EUR bn
+A cost (App. 12),net A reference 2035 rolling,172.488,EUR bn
+A cost (App. 12),net B reference 2035 rolling,172.488,EUR bn
+A cost (App. 12),gross civilian 2035 fixed,211.513,EUR bn
+A cost (App. 12),net A civilian 2035 fixed,199.919,EUR bn
+A cost (App. 12),net B civilian 2035 fixed,199.919,EUR bn
+A cost (App. 12),gross civilian 2035 rolling,184.082,EUR bn
+A cost (App. 12),net A civilian 2035 rolling,172.488,EUR bn
+A cost (App. 12),net B civilian 2035 rolling,172.488,EUR bn
+A Ukraine view,"ref envelope / pre-accession support, range",0.266395,share
+A Montenegro test (App. 8),Montenegro share low,0.0058206,share
+A Montenegro test (App. 8),Montenegro share high,0.0129901,share

@@ -1,0 +1,328 @@
+where_published,quantity,computed,published,tolerance,status
+App. 2,GDP per head PPP,19774.0397,19774,1,PASS
+App. 2,GDP ratio EU-27,0.3805,0.3805,0.0005,PASS
+App. 4,GNI ratio EU-27,0.3717,0.3717,0.0005,PASS
+App. 2,AROPE count (m),3.621,3.62,0.005,PASS
+App. 4,w_UA,0.1052,0.10519,0.0001,PASS
+App. 4,GNI_EU28,0.9513,0.95131,0.0001,PASS
+App. 4 / brief diagram 2.56,GNI_EU/GNI_UA,2.5593,2.5594,0.002,PASS
+"App. 4, Table 2.2",RPG_UA,0.3849,0.3849,0.0005,PASS
+App. 4,bracket^2,12.5636,12.564,0.02,PASS
+App. 4 / brief diagram 1.32,A_UA,1.3216,1.322,0.003,PASS
+App. 4 / brief diagram 1.29,sum A_j EU-27,1.2892,1.29,0.005,PASS
+App. 4 / brief 51%,alpha_UA S0 (%),50.62,50.6,0.15,PASS
+App. 4 / brief EUR379bn,"UA allocation, fixed pot",378.9729,378.9,1.0,PASS
+App. 4 / brief EUR767bn,"UA allocation, top-up",767.4615,767.2,5.0,PASS
+App. 4,"Annual, % of 2021 GDP",32.0349,32,0.6,PASS
+Brief Section 1 'three times',UA/BG multiplier,2.8424,3.0,0.2,PASS
+Brief Section 1 'twenty times',UA/DE multiplier,20.596,20.0,1.0,PASS
+Brief Section 1,Bulgaria income % of EU-28,63.3629,63.4,0.2,PASS
+App. 4 / brief 'about 39%',Ukraine income % of EU-28,39.0727,39.1,0.1,PASS
+App. 4,3.4 times Poland's general allocation,3.3657,3.4,0.05,PASS
+App. 4,bracket^2 = 6.55 x 1.918 (income part),6.5502,6.55,0.01,PASS
+App. 4,bracket^2 = 6.55 x 1.918 (regional part),1.9181,1.918,0.002,PASS
+"App. 4, Fig. 4.2",K Ukraine,68.9023,68.9,0.2,PASS
+"App. 4, Fig. 4.2",K Poland,14.7699,14.8,0.1,PASS
+"App. 4, Fig. 4.2",K Germany,8.1781,8.2,0.1,PASS
+App. 4,Ukraine line / Poland's,4.665,4.7,0.05,PASS
+App. 4,Ukraine line / Germany's,8.4252,8.4,0.05,PASS
+App. 4,income for Poland's line (%),84.392,84,0.5,PASS
+App. 4 (text says '28 countries'; with Ukraine: -0.24),"corr(ln w, ln income), 27 member states",-0.1217,-0.12,0.01,PASS
+App. 4,share of var(ln A) from size (%),69.4498,69,1,PASS
+App. 4,share of var(ln A) from income (%),23.5467,24,1,PASS
+App. 4,share of var(ln A) from regional+farm (%),7.0035,7,1,PASS
+"App. 6, Table 6.1",alpha_UA % - EU-27 averages (no recalculation),50.5419,50.5,0.3,PASS
+"App. 6, Table 6.1",fixed EUR bn - EU-27 averages (no recalculation),378.3887,378,1.0,PASS
+"App. 6, Table 6.1","alpha_UA % - GNI per head 20,336",48.2095,48.2,0.3,PASS
+"App. 6, Table 6.1","fixed EUR bn - GNI per head 20,336",360.9265,361,1.0,PASS
+"App. 6, Table 6.1","alpha_UA % - GNI per head 19,200",51.0827,51.1,0.3,PASS
+"App. 6, Table 6.1","fixed EUR bn - GNI per head 19,200",382.437,382,1.0,PASS
+"App. 6, Table 6.1",alpha_UA % - Rural AROPE 18.4%,43.5705,43.6,0.3,PASS
+"App. 6, Table 6.1",fixed EUR bn - Rural AROPE 18.4%,326.196,326,1.0,PASS
+"App. 6, Table 6.1",alpha_UA % - Rural AROPE 47.5%,58.0602,58.0,0.3,PASS
+"App. 6, Table 6.1",fixed EUR bn - Rural AROPE 47.5%,434.675,434,1.0,PASS
+"App. 6, Table 6.1",alpha_UA % - PPS vs PPP -3%,52.4615,52.5,0.3,PASS
+"App. 6, Table 6.1",fixed EUR bn - PPS vs PPP -3%,392.7597,393,1.0,PASS
+"App. 6, Table 6.1",alpha_UA % - PPS vs PPP +3%,48.8203,48.8,0.3,PASS
+"App. 6, Table 6.1",fixed EUR bn - PPS vs PPP +3%,365.4993,365,1.0,PASS
+"App. 6, Table 6.1","alpha_UA % - Combined low (AROPE low, GNI 20,336, +3%)",39.4828,39.5,0.3,PASS
+"App. 6, Table 6.1","fixed EUR bn - Combined low (AROPE low, GNI 20,336, +3%)",295.5933,295.59329881655185,1.0,PASS
+App. 6,"alpha_UA % - combined high (AROPE high, GNI 19,200, -3%)",60.2884,60.3,0.3,PASS
+App. 6,"alpha_UA % - GNI 19,200 and rural uplift 1.25",51.7197,51.7,0.2,PASS
+App. 2,rural uplift 1.25 (pts),0.6374,0.6,0.1,PASS
+App. 2,rural deduction 0.22m (pts),0.1666,0.15,0.05,PASS
+App. 2,World Bank rural share 30.6% (pts),0.3173,0.3,0.05,PASS
+App. 2,population 37.79m (pts),0.0711,0.07,0.02,PASS
+App. 2,EU-27 DP per ha,265.9153,266,0.5,PASS
+"App. 5, Table 5.1",APG_UA S4 90% of EU-27,0.0,0.0,0.01,PASS
+"App. 5, Table 5.1",alpha_UA % S4 90% of EU-27,51.1004,51.1,0.4,PASS
+"App. 5, Table 5.1",fixed S4 90% of EU-27,382.5697,382,3.0,PASS
+"App. 5, Table 5.1",per year S4 90% of EU-27,54.6528,54.6,0.4,PASS
+"App. 5, Table 5.1",% GDP S4 90% of EU-27,32.3389,32,0.6,PASS
+"App. 5, Table 5.1",top-up S4 90% of EU-27,782.3574,782,9.384,PASS
+"App. 5, Table 5.1",APG_UA S3 EUR205/ha,0.1195,0.118,0.01,PASS
+"App. 5, Table 5.1",alpha_UA % S3 EUR205/ha,55.802,55.7,0.4,PASS
+"App. 5, Table 5.1",fixed S3 EUR205/ha,417.7688,417,3.0,PASS
+"App. 5, Table 5.1",per year S3 EUR205/ha,59.6813,59.6,0.4,PASS
+"App. 5, Table 5.1",% GDP S3 EUR205/ha,35.3144,35,0.6,PASS
+"App. 5, Table 5.1",top-up S3 EUR205/ha,945.2209,943,11.316,PASS
+"App. 5, Table 5.1",APG_UA S2 EUR130/ha,0.6722,0.672,0.01,PASS
+"App. 5, Table 5.1",alpha_UA % S2 EUR130/ha,70.9396,70.9,0.4,PASS
+"App. 5, Table 5.1",fixed S2 EUR130/ha,531.0987,531,3.0,PASS
+"App. 5, Table 5.1",per year S2 EUR130/ha,75.8712,75.9,0.4,PASS
+"App. 5, Table 5.1",% GDP S2 EUR130/ha,44.8942,45,0.6,PASS
+"App. 5, Table 5.1",top-up S2 EUR130/ha,1827.5702,1828,21.936,PASS
+"App. 5, Table 5.1",APG_UA S1 25% of EU-27,2.1157,2.116,0.01,PASS
+"App. 5, Table 5.1",alpha_UA % S1 25% of EU-27,87.7954,87.8,0.4,PASS
+"App. 5, Table 5.1",fixed S1 25% of EU-27,657.2918,657,3.0,PASS
+"App. 5, Table 5.1",per year S1 25% of EU-27,93.8988,93.9,0.4,PASS
+"App. 5, Table 5.1",% GDP S1 25% of EU-27,55.5614,56,0.6,PASS
+"App. 5, Table 5.1",top-up S1 25% of EU-27,5385.6152,5389,64.668,PASS
+"App. 5, Fig. 5.1",Fig. 5.1 APG at 75%,0.1462,0.15,0.01,PASS
+"App. 5, Fig. 5.1",Fig. 5.1 alpha % at 75%,56.7506,56.7,0.1,PASS
+"App. 5, Fig. 5.1",Fig. 5.1 APG at 50%,0.6386,0.64,0.01,PASS
+"App. 5, Fig. 5.1",Fig. 5.1 alpha % at 50%,70.2346,70.2,0.1,PASS
+"App. 5, Fig. 5.1",Fig. 5.1 APG at 10%,6.5471,6.55,0.01,PASS
+"App. 5, Fig. 5.1",Fig. 5.1 alpha % at 10%,97.3658,97.4,0.1,PASS
+"App. 5, Fig. 5.1",Fig. 5.1 APG at 5%,13.9327,13.93,0.01,PASS
+"App. 5, Fig. 5.1",Fig. 5.1 alpha % at 5%,99.2797,99.3,0.1,PASS
+"App. 5, Fig. 5.1",Fig. 5.1 APG at 1%,73.0179,73.02,0.01,PASS
+"App. 5, Fig. 5.1",Fig. 5.1 alpha % at 1%,99.9693,100.0,0.1,PASS
+"App. 6, Table 6.1",S1 alpha_UA % - EU-27 averages,89.2991,89.3,0.3,PASS
+"App. 6, Table 6.1","S1 alpha_UA % - GNI per head 20,336",86.7237,86.7,0.3,PASS
+"App. 6, Table 6.1","S1 alpha_UA % - GNI per head 19,200",87.9924,88.0,0.3,PASS
+"App. 6, Table 6.1",S1 alpha_UA % - Rural AROPE 18.4%,84.4262,84.4,0.3,PASS
+"App. 6, Table 6.1",S1 alpha_UA % - Rural AROPE 47.5%,90.661,90.7,0.3,PASS
+"App. 6, Table 6.1",S1 alpha_UA % - PPS vs PPP -3%,88.4852,88.5,0.3,PASS
+"App. 6, Table 6.1",S1 alpha_UA % - PPS vs PPP +3%,87.0906,87.1,0.3,PASS
+"App. 3, Table 3.2",model share % BE,0.909,0.91,0.05,PASS
+"App. 3, Table 3.2",model share % BG,2.625,2.63,0.05,PASS
+"App. 3, Table 3.2",model share % CZ,3.7318,3.73,0.05,PASS
+"App. 3, Table 3.2",model share % DK,0.9377,0.94,0.05,PASS
+"App. 3, Table 3.2",model share % DE,8.1143,8.11,0.05,PASS
+"App. 3, Table 3.2",model share % EE,0.7081,0.7,0.05,PASS
+"App. 3, Table 3.2",model share % IE,1.5501,1.55,0.05,PASS
+"App. 3, Table 3.2",model share % EL,5.586,5.59,0.05,PASS
+"App. 3, Table 3.2",model share % ES,10.3342,10.33,0.05,PASS
+"App. 3, Table 3.2",model share % FR,10.7888,10.79,0.05,PASS
+"App. 3, Table 3.2",model share % HR,1.8539,1.86,0.05,PASS
+"App. 3, Table 3.2",model share % IT,10.2673,10.27,0.05,PASS
+"App. 3, Table 3.2",model share % CY,0.1914,0.19,0.05,PASS
+"App. 3, Table 3.2",model share % LV,1.134,1.14,0.05,PASS
+"App. 3, Table 3.2",model share % LT,1.722,1.72,0.05,PASS
+"App. 3, Table 3.2",model share % LU,0.0478,0.05,0.05,PASS
+"App. 3, Table 3.2",model share % HU,4.6887,4.69,0.05,PASS
+"App. 3, Table 3.2",model share % MT,0.134,0.13,0.05,PASS
+"App. 3, Table 3.2",model share % NL,0.9688,0.97,0.05,PASS
+"App. 3, Table 3.2",model share % AT,1.2631,1.26,0.05,PASS
+"App. 3, Table 3.2",model share % PL,15.3405,15.34,0.05,PASS
+"App. 3, Table 3.2",model share % PT,4.4375,4.44,0.05,PASS
+"App. 3, Table 3.2",model share % RO,7.4025,7.4,0.05,PASS
+"App. 3, Table 3.2",model share % SI,0.6411,0.64,0.05,PASS
+"App. 3, Table 3.2",model share % SK,2.4885,2.49,0.05,PASS
+"App. 3, Table 3.2",model share % FI,1.0621,1.06,0.05,PASS
+"App. 3, Table 3.2",model share % SE,1.0717,1.07,0.05,PASS
+App. 3,corridor MAE (pp),0.074,0.07,0.01,PASS
+App. 3,corridor max error (pp),0.3358,0.33,0.02,PASS
+App. 3,corridor correlation,0.9996,0.9996,0.0003,PASS
+App. 3,number capped,7,7,0,PASS
+App. 7,sum b_j,0.8458,0.8442,0.002,PASS
+App. 7 / Table 6.1,alpha_UA % corridor EU-27 only (cap held),37.4734,37.5,0.1,PASS
+App. 7 '<0.05 points',Bulgaria's cap effect (pts),0.0326,0.025,0.025,PASS
+App. 7 (Bulgaria only),members capped after rescaling,1,1,0,PASS
+App. 7 '59%',floored members end at x of their 2021-27 share (%),59.1715,59,0.5,PASS
+App. 7 / Table 6.1,"UA corridor, fixed (EUR bn)",280.5493,281,1,PASS
+App. 7 / Table 6.1,"UA corridor, top-up (EUR bn)",448.6879,449,3,PASS
+"App. 6, Table 6.1","alpha_UA % corridor EU-27 only, S1",52.3229,52.3,0.3,PASS
+App. 7 / brief '23 of 27',"members short, (a)",23,23,0,PASS
+App. 7,shortfall (a) EUR bn,143.3181,143,2.5,PASS
+App. 7,"members short, (b)",22,22,0,PASS
+App. 7,shortfall (b) EUR bn,175.638,176,3,PASS
+App. 7,EU-27 keeps of pot,369.6901,370,1.5,PASS
+App. 7 (Kyiv city only),oblasts above 75% of EU GDP per head,1,1,0,PASS
+App. 7,LDR earmark % of envelope,106.8809,107,0.5,PASS
+App. 9,baseline 2021-27 grants,19.825,19.8,0.06,PASS
+App. 9,baseline 2021-27 reference,67.825,67.8,0.06,PASS
+App. 9,baseline 2021-27 civilian,126.125,126.1,0.06,PASS
+App. 9,baseline 2021-27 defence,186.125,186.1,0.06,PASS
+App. 9 / brief 'five in six',loan share of 2021-27 civilian aid (%),84.2815,84,0.6,PASS
+App. 10 / Fig. 2,K,230.3021,230.3,0.5,PASS
+App. 10,cap binds below,219.3353,219.3,0.5,PASS
+App. 10,floor binds above,287.8776,287.8,0.6,PASS
+Fig. 2,"cap, civilian",132.4313,132.4,0.06,PASS
+Fig. 2,"cap, reference",71.2163,71.2,0.06,PASS
+Fig. 2 (101),"floor, civilian",100.9,100.9,0.06,PASS
+App. 8,CAP rate EUR/ha,286.5925,286.6,0.1,PASS
+App. 8,Montenegro CAP area (ha),249483.1461,249500,300,PASS
+App. 8,full CAP for Ukraine,9.171,9.17,0.01,PASS
+App. 8,home affairs a year,0.8554,0.86,0.01,PASS
+App. 8,border population (m),9.3376,9.34,0.01,PASS
+App. 8,Interreg a year,0.0923,0.09,0.006,PASS
+Fig. 1 / App. 13,envelope grants,62.941,62.9,0.1,PASS
+Fig. 1 / App. 13,envelope reference,113.341,113.3,0.1,PASS
+Fig. 1 / App. 13,envelope civilian,174.556,174.6,0.1,PASS
+Fig. 1 / App. 13,envelope defence,237.556,237.6,0.1,PASS
+"App. 11, Table 11.1",annual ref 2028,14.6975,14.7,0.06,PASS
+"App. 11, Table 11.1",annual civ 2028,23.4425,23.4,0.06,PASS
+"App. 11, Table 11.1",annual ref 2029,15.1567,15.2,0.06,PASS
+"App. 11, Table 11.1",annual civ 2029,23.9017,23.9,0.06,PASS
+"App. 11, Table 11.1",annual ref 2030,15.5235,15.5,0.06,PASS
+"App. 11, Table 11.1",annual civ 2030,24.2685,24.3,0.06,PASS
+"App. 11, Table 11.1",annual ref 2031,15.8903,15.9,0.06,PASS
+"App. 11, Table 11.1",annual civ 2031,24.6353,24.6,0.06,PASS
+"App. 11, Table 11.1",annual ref 2032,16.624,16.6,0.06,PASS
+"App. 11, Table 11.1",annual civ 2032,25.369,25.4,0.06,PASS
+"App. 11, Table 11.1",annual ref 2033,17.3577,17.4,0.06,PASS
+"App. 11, Table 11.1",annual civ 2033,26.1027,26.1,0.06,PASS
+"App. 11, Table 11.1",annual ref 2034,18.0914,18.1,0.06,PASS
+"App. 11, Table 11.1",annual civ 2034,26.8364,26.8,0.06,PASS
+Table 11.1,farm 2028-34,35.5833,35.6,0.05,PASS
+Fig. 1 note (printed 'about EUR7bn'; 6.5),home+cross-border in bars,6.5415,6.5,0.06,PASS
+Table 11.1 note,2037 envelope ref,20.2924,20.3,0.05,PASS
+Table 11.1 note,2037 envelope civ,29.0374,29.0,0.05,PASS
+App. 13,envelope 41m ha,123.3489,123.3,0.1,PASS
+App. 13,envelope 23m ha,103.3332,103.3,0.1,PASS
+App. 13,envelope 20m ha,99.9973,99.9,0.1,PASS
+App. 13,envelope CAP frozen at 40%,103.4364,103.4,0.1,PASS
+App. 13,envelope home share 15%,110.9459,110.9,0.1,PASS
+App. 13,envelope home share 35%,115.7362,115.7,0.1,PASS
+App. 9-10,rolling baseline 2030 grants,27.9293,27.9,0.06,PASS
+App. 9-10,rolling baseline 2030 reference,94.7864,94.8,0.06,PASS
+App. 9-10,rolling baseline 2030 civilian,145.8864,145.9,0.06,PASS
+App. 9-10,rolling baseline 2032 grants,32.6936,32.7,0.06,PASS
+App. 9-10,rolling baseline 2032 reference,110.1579,110.2,0.06,PASS
+App. 9-10,rolling baseline 2032 civilian,143.2579,143.3,0.06,PASS
+App. 9-10,rolling baseline 2035 grants,34.0,34.0,0.06,PASS
+App. 9-10,rolling baseline 2035 reference,100.0,100.0,0.06,PASS
+App. 9-10,rolling baseline 2035 civilian,100.0,100.0,0.06,PASS
+Table 11.3,reference core rolling 2030,14.218,14.2,0.06,PASS
+Table 11.3,reference core rolling 2032,16.5237,16.5,0.06,PASS
+Table 11.3,reference core rolling 2035,15.0,15.0,0.06,PASS
+Table 10.2,civilian core rolling 2030,21.883,21.9,0.06,PASS
+Table 10.2,civilian core rolling 2032,21.4887,21.5,0.06,PASS
+Table 10.2,civilian core rolling 2035,15.0,15.0,0.06,PASS
+Table 10.2,Table 10.2 per year grants 2028,2.9737,3.0,0.06,PASS
+Table 10.2,Table 10.2 % GDP grants 2028,1.7596,1.8,0.06,PASS
+Table 10.2,Table 10.2 U/K grants 2028,9.0387,9,0.6,PASS
+Table 10.2,Table 10.2 per year civilian 2028,18.9187,18.9,0.06,PASS
+Table 10.2,Table 10.2 % GDP civilian 2028,11.1945,11.2,0.06,PASS
+Table 10.2,Table 10.2 U/K civilian 2028,57.5033,58,0.6,PASS
+Table 10.2,Table 10.2 per year grants 2030,4.1894,4.2,0.06,PASS
+Table 10.2,Table 10.2 % GDP grants 2030,2.4789,2.5,0.06,PASS
+Table 10.2,Table 10.2 U/K grants 2030,12.7336,13,0.6,PASS
+Table 10.2,Table 10.2 per year civilian 2030,21.883,21.9,0.06,PASS
+Table 10.2,Table 10.2 % GDP civilian 2030,12.9485,12.9,0.06,PASS
+Table 10.2,Table 10.2 U/K civilian 2030,66.513,67,0.6,PASS
+Table 10.2,Table 10.2 per year grants 2032,4.904,4.9,0.06,PASS
+Table 10.2,Table 10.2 % GDP grants 2032,2.9018,2.9,0.06,PASS
+Table 10.2,Table 10.2 U/K grants 2032,14.9058,15,0.6,PASS
+Table 10.2,Table 10.2 per year civilian 2032,21.4887,21.5,0.06,PASS
+Table 10.2,Table 10.2 % GDP civilian 2032,12.7152,12.7,0.06,PASS
+Table 10.2,Table 10.2 U/K civilian 2032,65.3145,65,0.6,PASS
+Table 10.2,Table 10.2 per year grants 2035,5.1,5.1,0.06,PASS
+Table 10.2,Table 10.2 % GDP grants 2035,3.0178,3.0,0.06,PASS
+Table 10.2,Table 10.2 U/K grants 2035,15.5014,16,0.6,PASS
+Table 10.2,Table 10.2 per year civilian 2035,15.0,15.0,0.06,PASS
+Table 10.2,Table 10.2 % GDP civilian 2035,8.8757,8.9,0.06,PASS
+Table 10.2,Table 10.2 U/K civilian 2035,45.5923,46,0.6,PASS
+Table 11.2,Table 11.2 envelope 2030 (B=126.1),121.617,121.6,0.1,PASS
+Table 11.2,Table 11.2 envelope 2030 (B=145.9),136.4381,136.4,0.1,PASS
+Table 11.2,Table 11.2 envelope 2032 (B=126.1),71.6127,71.6,0.1,PASS
+Table 11.2,Table 11.2 envelope 2032 (B=143.3),79.3225,79.3,0.1,PASS
+Table 11.2,Table 11.2 envelope 2035 (B=100.0),147.1248,147.1,0.1,PASS
+Table 11.3,Table 11.3 7-year total 2030,141.6505,141.6,0.1,PASS
+Table 11.3,Table 11.3 7-year total 2032,157.7905,157.8,0.1,PASS
+Table 11.3,Table 11.3 7-year total 2035,147.1248,147.1,0.1,PASS
+"App. 8, 12",other headings 2028-34,36.5148,36.5,0.1,PASS
+App. 8,own resources a year,1.6562,1.66,0.01,PASS
+App. 12,gross reference 2028 fixed,150.2978,150.3,0.15,PASS
+App. 12,net A reference 2028 fixed,38.7044,38.7,0.15,PASS
+App. 12,net B reference 2028 fixed,104.7044,104.7,0.15,PASS
+Fig. 6,net A per year reference 2028 fixed,5.5292,5.5,0.05,PASS
+Fig. 6,net B per year reference 2028 fixed,14.9578,15.0,0.05,PASS
+App. 12 / brief Sec. 5 (was 0.03/0.08),net A % of EU GNI reference,0.0246,0.02,0.006,PASS
+App. 12 / brief Sec. 5 (was 0.08/0.13),net B % of EU GNI reference,0.0665,0.07,0.006,PASS
+App. 12,gross reference 2030 fixed,104.2897,104.3,0.15,PASS
+App. 12,net A reference 2030 fixed,24.5802,24.6,0.15,PASS
+App. 12,net B reference 2030 fixed,71.723,71.7,0.15,PASS
+App. 12,net A per year reference 2030 fixed,4.916,4.9,0.06,PASS
+App. 12,net B per year reference 2030 fixed,14.3446,14.3,0.06,PASS
+App. 12,gross reference 2030 rolling,124.5108,124.5,0.15,PASS
+App. 12,net A reference 2030 rolling,44.8012,44.8,0.15,PASS
+App. 12,net B reference 2030 rolling,91.9441,91.9,0.15,PASS
+App. 12,net A per year reference 2030 rolling,8.9602,9.0,0.06,PASS
+App. 12,net B per year reference 2030 rolling,18.3888,18.4,0.06,PASS
+App. 12,gross reference 2032 fixed,61.2163,61.2,0.15,PASS
+App. 12,net A reference 2032 fixed,13.3906,13.4,0.15,PASS
+App. 12,net B reference 2032 fixed,41.6763,41.7,0.15,PASS
+App. 12,net A per year reference 2032 fixed,4.4635,4.5,0.06,PASS
+App. 12,net B per year reference 2032 fixed,13.8921,13.9,0.06,PASS
+App. 12,gross reference 2032 rolling,80.2661,80.3,0.15,PASS
+App. 12,net A reference 2032 rolling,32.4403,32.4,0.15,PASS
+App. 12,net B reference 2032 rolling,60.7261,60.7,0.15,PASS
+App. 12,net A per year reference 2032 rolling,10.8134,10.8,0.06,PASS
+App. 12,net B per year reference 2032 rolling,20.242,20.2,0.06,PASS
+App. 12,gross civilian 2028 fixed,211.5128,211.5,0.15,PASS
+App. 12,net A civilian 2028 fixed,99.9194,99.9,0.15,PASS
+App. 12,net B civilian 2028 fixed,165.9194,165.9,0.15,PASS
+Fig. 6,net A per year civilian 2028 fixed,14.2742,14.3,0.05,PASS
+Fig. 6,net B per year civilian 2028 fixed,23.7028,23.7,0.05,PASS
+App. 12 / brief Sec. 5 (was 0.03/0.08),net A % of EU GNI civilian,0.0635,0.06,0.006,PASS
+App. 12 / brief Sec. 5 (was 0.08/0.13),net B % of EU GNI civilian,0.1054,0.11,0.006,PASS
+App. 12,gross civilian 2030 fixed,148.0147,148.0,0.15,PASS
+App. 12,net A civilian 2030 fixed,68.3052,68.3,0.15,PASS
+App. 12,net B civilian 2030 fixed,115.448,115.4,0.15,PASS
+App. 12,net A per year civilian 2030 fixed,13.661,13.7,0.06,PASS
+App. 12,net B per year civilian 2030 fixed,23.0896,23.1,0.06,PASS
+App. 12,gross civilian 2030 rolling,162.8358,162.8,0.15,PASS
+App. 12,net A civilian 2030 rolling,83.1262,83.1,0.15,PASS
+App. 12,net B civilian 2030 rolling,130.2691,130.3,0.15,PASS
+App. 12,net A per year civilian 2030 rolling,16.6252,16.6,0.06,PASS
+App. 12,net B per year civilian 2030 rolling,26.0538,26.1,0.06,PASS
+App. 12,gross civilian 2032 fixed,87.4513,87.4,0.15,PASS
+App. 12,net A civilian 2032 fixed,39.6256,39.6,0.15,PASS
+App. 12,net B civilian 2032 fixed,67.9113,67.9,0.15,PASS
+App. 12,net A per year civilian 2032 fixed,13.2085,13.2,0.06,PASS
+App. 12,net B per year civilian 2032 fixed,22.6371,22.6,0.06,PASS
+App. 12,gross civilian 2032 rolling,95.1611,95.2,0.15,PASS
+App. 12,net A civilian 2032 rolling,47.3353,47.3,0.15,PASS
+App. 12,net B civilian 2032 rolling,75.6211,75.6,0.15,PASS
+App. 12,net A per year civilian 2032 rolling,15.7784,15.8,0.06,PASS
+App. 12,net B per year civilian 2032 rolling,25.207,25.2,0.06,PASS
+App. 12,gross reference 2035 fixed,150.2978,150.3,0.15,PASS
+App. 12,net A reference 2035 fixed,138.7044,138.7,0.15,PASS
+App. 12,net B reference 2035 fixed,138.7044,138.7,0.15,PASS
+App. 12,net A per year reference 2035 fixed,19.8149,19.8,0.06,PASS
+App. 12,net B per year reference 2035 fixed,19.8149,19.8,0.06,PASS
+App. 12,gross reference 2035 rolling,184.0816,184.1,0.15,PASS
+App. 12,net A reference 2035 rolling,172.4882,172.5,0.15,PASS
+App. 12,net B reference 2035 rolling,172.4882,172.5,0.15,PASS
+App. 12,net A per year reference 2035 rolling,24.6412,24.6,0.06,PASS
+App. 12,net B per year reference 2035 rolling,24.6412,24.6,0.06,PASS
+App. 12,gross civilian 2035 fixed,211.5128,211.5,0.15,PASS
+App. 12,net A civilian 2035 fixed,199.9194,199.9,0.15,PASS
+App. 12,net B civilian 2035 fixed,199.9194,199.9,0.15,PASS
+App. 12,net A per year civilian 2035 fixed,28.5599,28.6,0.06,PASS
+App. 12,net B per year civilian 2035 fixed,28.5599,28.6,0.06,PASS
+App. 12,gross civilian 2035 rolling,184.0816,184.1,0.15,PASS
+App. 12,net A civilian 2035 rolling,172.4882,172.5,0.15,PASS
+App. 12,net B civilian 2035 rolling,172.4882,172.5,0.15,PASS
+App. 12,net A per year civilian 2035 rolling,24.6412,24.6,0.06,PASS
+App. 12,net B per year civilian 2035 rolling,24.6412,24.6,0.06,PASS
+Brief Sec. 5 '3-27%' (was 'up to a quarter'),"ref: rise vs EUR14.3bn, min (%)",2.8827,3,0.5,PASS
+Brief Sec. 5 '3-27%' (was 'up to a quarter'),"ref: rise vs EUR14.3bn, max (%)",26.6395,27,0.5,PASS
+Brief Sec. 5 '60-90%',"civ: rise vs EUR14.3bn, min (%)",64.0977,60,5,PASS
+Brief Sec. 5 '60-90%',"civ: rise vs EUR14.3bn, max (%)",87.8545,90,5,PASS
+Brief Sec. 5 'roughly triple',ref: grants multiple (2028),3.026,3.0,0.15,PASS
+Brief Sec. 5 'about fivefold',civ: grants multiple (2028),4.8264,5.0,0.25,PASS
+App. 12 'about EUR9bn',civ: commitments rise (EUR bn),9.1568,9,0.2,PASS
+App. 12 'about EUR18.5bn',civ: grants rise (EUR bn),18.5854,18.5,0.1,PASS
+App. 12 'about EUR9.8bn',ref: grants rise (EUR bn),9.8404,9.8,0.1,PASS
+App. 8 (was 0.71),Montenegro share low (%),0.5821,0.58,0.01,PASS
+App. 8 (was 1.72),Montenegro share high (%),1.299,1.3,0.01,PASS
+App. 8 (was 3.2),Montenegro non-CAP amount low (EUR bn),2.6482,2.6,0.06,PASS
+App. 8 (was 7.8),Montenegro non-CAP amount high (EUR bn),5.91,5.9,0.06,PASS
+App. 8 / brief Sec. 2 (was 'three'),"multiple of EUR1,085m, low",2.4407,2.4,0.1,PASS
+App. 8 / brief Sec. 2 (was 'seven'),"multiple of EUR1,085m, high",5.447,5.5,0.1,PASS
+App. 8 / brief Sec. 2 (was 'twelve'),"multiple on the whole pot, high",8.9633,9,0.2,PASS
+App. 8,Montenegro baseline implied (EUR m),1033.3333,1033,1,PASS
