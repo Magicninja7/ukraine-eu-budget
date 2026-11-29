@@ -62,12 +62,3 @@ November 2026. World Bank WDI codes are in Appendix 2.
 ## Checks
 
 `output/checks.csv` lists every check (327 at release); all pass. Where the text was corrected after v8, the `where_published` column gives the old value in brackets.
-
-## Changes from v8
-
-- Montenegro test (Appendix 8; brief, Section 2): with the stated inputs the share is 0.58–1.30% (€2.6–5.9bn on the non-CAP element, about 2.5–5.5 times €1,085m, up to nine times on the whole pot), not 0.71–1.72%. The conclusion that €1,085m is the cap is unchanged.
-- "% of EU income" now uses EU GNI of €22.5tn a year (see above): 0.02–0.07% (reference case) and 0.06–0.11% (all civilian loans), previously 0.03–0.08% and 0.08–0.13%.
-- Brief, Section 5: the reference-case envelope is 3–27% above €14.3bn a year ("up to a quarter" before).
-- Brief, Figure 1 note: home-affairs and cross-border money in the bars is about €6.5bn (was "about €7bn").
-- Appendix 4: the −0.12 correlation of size and income is across the 27 member states (−0.24 with Ukraine).
-- Script: the EU-27-only corridor (Appendix 7) now uses unrounded raw shares and holds Bulgaria's cap after rescaling; the corridor normalises the reference shares once for both floor and cap; Montenegro's member weights use EU-27-plus-Montenegro denominators; constants that were typed in (Bulgaria's income, the Kyiv-city exclusion) are now read from the data; 150 further published numbers are checked (Tables 5.1, 6.1 S1 rows, 10.2, 11.2, 11.3, 12.1–12.2 incl. 2035 rows; Appendix 2 data variants; Appendix 4 lines and decomposition).
