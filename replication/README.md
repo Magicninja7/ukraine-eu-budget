@@ -1,7 +1,7 @@
 # Replication files
 
 **What would Ukraine get from the EU budget?** Policy brief and technical appendix.
-Jan Ptaszek (2026). Zenodo. doi:10.5281/zenodo.24657039. Licence: CC BY 4.0.
+Jan Ptaszek (2026). Zenodo. doi:10.5281/zenodo.24686009. Licence: CC BY 4.0.
 
 ## Run
 

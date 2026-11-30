@@ -2,7 +2,7 @@
 """
 Replication script for
   Ptaszek, J. (2026). What would Ukraine get from the EU budget? Policy brief
-  and technical appendix. Zenodo. doi:10.5281/zenodo.24657039
+  and technical appendix. Zenodo. doi:10.5281/zenodo.24686009
 
 Recomputes every headline number of the policy brief and the tables of the
 technical appendix ("App. N" below) from the input files in ./data, and

@@ -2,7 +2,7 @@
 
 Policy brief, technical appendix and replication files.
 
-Jan Ptaszek (2026). Zenodo. [doi:10.5281/zenodo.24657039](https://doi.org/10.5281/zenodo.24657039). Licence: CC BY 4.0.
+Jan Ptaszek (2026). Zenodo. [doi:10.5281/zenodo.24686009](https://doi.org/10.5281/zenodo.24686009). Licence: CC BY 4.0.
 
 The Zenodo record is the version of record; this repository mirrors it.
 
