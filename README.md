@@ -28,6 +28,13 @@ Compile both `.tex` files in `paper/` with XeLaTeX. The appendix also needs BibT
 
 ```
 cd paper
-xelatex Ukraine_EU_budget_short_v9.tex
-xelatex supplementary_material_v9.tex && bibtex supplementary_material_v9 && xelatex supplementary_material_v9.tex && xelatex supplementary_material_v9.tex
+xelatex Ukraine_EU_budget_short_v10.tex
+xelatex supplementary_material_v10.tex && bibtex supplementary_material_v10 && xelatex supplementary_material_v10.tex && xelatex supplementary_material_v10.tex
 ```
+
+## Changes
+
+**v10 (30 November 2026).** Corrections only; no results changed.
+- Short brief, Figure 2: redrawn. Each way of counting aid (grants only, reference case, all civilian loans, with the defence loan) is shown as its floor-to-cap range against the formula result; the old figure set one case's floor beside another case's cap.
+- Technical appendix, Appendix 10: the cross-reference to Figure 2 listed €55bn, a figure the report does not use; it now lists the values the figure shows.
+- Technical appendix, Table 10.1: added the reference-case row for 2021–27 (B = €67.8bn, cap €71.2bn) and noted the defence-loan case (B = €186.1bn, cap €195.4bn).
